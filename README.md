@@ -72,8 +72,3 @@ python training/track_a_train.py
 1. **RQ1 (Track A):** Impact of normalisation (Pre-LN vs. RMSNorm) and positional encodings on gradient flow and sample efficiency.
 2. **RQ2 (Track B):** Empirical gain of QLoRA instruction tuning vs. unadapted retrieval baselines on citation precision.
 3. **RQ3 (Guardrails):** Groundedness and false-positive hallucination rates of calibrated abstention gates.
-
----
-
-## License
-MIT License.
