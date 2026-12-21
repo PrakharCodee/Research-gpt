@@ -3,10 +3,6 @@
 > **A Domain-Specialised GPT Language Model and Evidence-Grounded Research Assistant**  
 > *Postgraduate Dissertation & Advanced AI Engineering Implementation*
 
-[![PyTorch](https://img.shields.io/badge/PyTorch-2.0%2B-EE4C2C.svg?style=flat&logo=pytorch)](https://pytorch.org/)
-[![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![CUDA](https://img.shields.io/badge/CUDA-Enabled-76B900.svg?logo=nvidia)](https://developer.nvidia.com/cuda-zone)
-
 ---
 
 ## Architecture Overview
