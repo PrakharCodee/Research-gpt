@@ -67,18 +67,3 @@ flowchart TD
 ```
 
 ---
-
-## 3. Data Pipeline & Ingestion Architecture
-
-### 3.1 Deduplication, Licensing, and Permitted Uses
-* **Source:** Open-access papers on arXiv (CS.CL, CS.LG, CS.AI). License metadata is checked via the arXiv API (favoring `http://creativecommons.org/licenses/by/4.0/` or standard arXiv distribution license for educational research).
-* **Deduplication:**
-  1. *Exact Document Match:* SHA-256 hash on normalized text.
-  2. *Near-Duplicate Chunk Match:* MinHash with 128 permutations, Jaccard threshold $\theta = 0.85$.
-* **Benchmark Decontamination:** The test split is partitioned strictly at the *document level* (never at chunk level). Papers published after a defined cutoff date (e.g., past 3 months) are held out exclusively for testing to prevent memorization overlap.
-
-### 3.2 Tokenizer Implementation for Track A
-* We train a custom Byte-Pair Encoding (BPE) tokenizer using Hugging Face `tokenizers` library with:
-  * Vocabulary Size: $V = 8,192$ (for small scratch model efficiency) or $V = 16,384$.
-  * Special Tokens: `<pad>`, `<unk>`, `<s>`, `</s>`, `<doc_sep>`.
-  * Preserves code indentation, mathematical symbols, and sub-word units.
