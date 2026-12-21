@@ -39,27 +39,6 @@ flowchart TD
 
 ---
 
-## Repository Structure
-
-```
-ResearchGPT/
-├── models/
-│   └── track_a_model.py      # PyTorch Decoder-Only Transformer & Generation Sampler
-├── training/
-│   └── track_a_train.py      # Reproducible Pretraining Loop with AMP & Checkpointing
-├── rag/
-│   └── track_b_rag.py        # Hybrid RRF Retriever, Citation Engine & Security Guardrails
-├── tests/
-│   ├── test_track_a.py       # Causal Leak & Architectural Unit Tests
-│   └── test_track_b.py       # RAG, Guardrails & Abstention Tests
-├── docs/
-│   └── blueprint.md          # Complete Dissertation Proposal & Architectural Blueprint
-├── requirements.txt          # Python Dependencies
-└── README.md
-```
-
----
-
 ## Quickstart
 
 ### 1. Installation
